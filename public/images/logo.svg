@@ -1,9 +1,22 @@
-<svg width="147" height="50" viewBox="0 0 147 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="200" height="50" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Farm Icon Badge -->
+  <circle cx="25" cy="25" r="23" fill="#E8AF30"/>
+  <circle cx="25" cy="25" r="21" stroke="#002719" stroke-width="1.5" stroke-dasharray="2 2"/>
+  
+  <!-- Sprout & Roots Graphic inside badge -->
+  <path d="M25 35V21" stroke="#002719" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Root Branches -->
+  <path d="M25 32C22 34 20 37 19 39" stroke="#002719" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M25 32C28 34 30 37 31 39" stroke="#002719" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Leaf 1 -->
+  <path d="M25 21C22 17 16 17 15 22C19 23 23 22 25 21Z" fill="#15803D"/>
+  <!-- Leaf 2 -->
+  <path d="M25 18C28 13 35 14 35 19C31 20 27 19 25 18Z" fill="#002719"/>
+  <!-- Sun Rising -->
+  <circle cx="25" cy="13" r="2.5" fill="#FFFFFF"/>
 
-<circle cx="25" cy="25" r="25" fill="#EECE38"/>
-
-<path d="M26.4122 17.3369H24.9702V19.849H26.4122V17.3369Z" fill="#2C2C2C"/>
-<path d="M14.5326 20.5762L13.6572 20.7388L13.9406 22.2647L14.816 22.1021L14.5326 20.5762Z" fill="#2C2C2C"/>
-<path d="M19.5967 14.0152C20.6065 14.0152 21.4252 13.1968 21.4252 12.1865C21.4252 11.1765 20.6065 10.3579 19.5967 10.3579C18.5863 10.3579 17.7676 11.1765 17.7676 12.1865C17.7676 13.1968 18.5863 14.0152 19.5967 14.0152Z" fill="#2C2C2C"/>
-<path d="M18.7543 16.75L12.9619 17.8939L11.7583 20.891L11.8575 20.8842C11.9756 20.8752 12.084 20.9566 12.1111 21.0732L12.3215 21.982C12.4121 21.9692 12.5035 21.9602 12.5967 21.9602C12.6007 21.9602 12.604 21.9606 12.6078 21.9606L12.4497 21.1096L13.5396 18.1728L15.6252 20.0818C15.6276 20.0814 15.6293 20.0797 15.6312 20.0794L21.1438 19.0557L18.7543 16.75Z" fill="#2C2C2C"/>
+  <!-- Brand Typography: GreenRoot -->
+  <text x="58" y="30" font-family="'Bricolage Grotesque', 'Inter', system-ui, sans-serif" font-size="24" font-weight="900" fill="#FFFFFF" letter-spacing="-0.5">Green<tspan fill="#E8AF30">Root</tspan></text>
+  <!-- Tagline -->
+  <text x="59" y="42" font-family="'Inter', system-ui, sans-serif" font-size="8.5" font-weight="800" fill="#86EFAC" letter-spacing="2.5">ORGANIC FARM</text>
 </svg>
